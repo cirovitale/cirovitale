@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 800 450" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" fill="#141514" font-weight="500" role="img" lang="it">
+  <title>Text-to-SQL, confronto su 92 domande. Il Question Match passa dal 4,35% al 31,52% dopo il fine-tuning.</title>
+  <rect width="800" height="450" fill="#f1f0eb"/>
+  <text x="49" y="83" font-size="28" font-weight="600" letter-spacing="1.1">QUESTION MATCH</text>
+  <text x="749" y="83" font-size="33" font-weight="600" fill="#00774a" text-anchor="end">+27,17 p.p.</text>
+  <g font-size="115" letter-spacing="-7" font-weight="400">
+    <text x="40" y="235">4,35<tspan font-size="66">%</tspan></text>
+    <path d="M319 193H417M387 161l32 32 -32 32" fill="none" stroke="#141514" stroke-width="8"/>
+    <text x="751" y="235" text-anchor="end">31,52<tspan font-size="66">%</tspan></text>
+  </g>
+  <rect x="50" y="285" width="700" height="28" fill="#c9c9c3"/>
+  <rect x="50" y="285" width="60.9" height="28"/>
+  <rect x="110.9" y="285" width="380.38" height="28" fill="#00774a"/>
+  <path d="M50 326v13M400 326v13M750 326v13" stroke="#141514" stroke-width="2"/>
+  <g font-size="26">
+    <text x="49" y="375">0%</text>
+    <text x="400" y="375" text-anchor="middle">25%</text>
+    <text x="751" y="375" text-anchor="end">50%</text>
+  </g>
+  <path d="M23 32h18m-9 -9v18 M759 32h18m-9 -9v18 M23 418h18m-9 -9v18 M759 418h18m-9 -9v18" stroke="#141514" stroke-width="1.7"/>
+</svg>
