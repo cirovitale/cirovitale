@@ -44,14 +44,17 @@ A multimodal TensorFlow model combines glucose monitor and Fitbit signals with i
 ## Research
 
 **[Bridging the Latency Gap: A Multi-Agent System for Low-Latency Intraday Trading](https://doi.org/10.1016/j.eswa.2026.135514)**<br>
-Ciro Vitale, Gerardo Iovane · *Expert Systems with Applications* · Elsevier · 2026 · [Thesis](https://cirovitale.me/en#a-multi-agent-system-for-financial-trading-based-on-artificial-intelligence)
+**Ciro Vitale**, Gerardo Iovane<br>
+*Expert Systems with Applications* · Elsevier · Art. 135514 · 2026 · [Thesis](https://cirovitale.me/en#a-multi-agent-system-for-financial-trading-based-on-artificial-intelligence)
 
-**[Chain-to-Cognition: From Blockchain-Certified Events to Agentic Supply Chain Digital Twins](https://www.ital-ia2026.it/en/workshop/generative-agentic-ai.html#:~:text=Chain%2Dto%2DCognition%3A%20From%20Blockchain%2DCertified%20Events%20to%20Agentic%20Supply%20Chain%20Digital%20Twins)**<br>
-Ital-IA 2026 · Generative & Agentic AI · Rome · *accepted, pending publication*
+**[Chain-to-Cognition: From Blockchain-Certified Events to Agentic Supply Chain Digital Twins](https://ceur-ws.org/Vol-4364/paper85.pdf)**<br>
+**Ciro Vitale**, Pasquale Perillo, Pietro Catalano, Salvatore Moscariello, Angelo Ciaramella, Michele Di Capua, Aniello De Prisco<br>
+Ital-IA 2026 · Generative & Agentic AI · Rome · [*CEUR Workshop Proceedings*, Vol. 4364, pp. 585–590](https://ceur-ws.org/Vol-4364/#paper85)
 
-**[Digital Twin and Fintech Services for Sustainable Supply Chains – The SmarTwin project](https://www.ital-ia2026.it/en/workshop/ai-per-l-industria.html#:~:text=Digital%20Twin%20and%20Fintech%20Services%20for%20Sustainable%20Supply%20Chains%20%E2%80%93%20The%20SmarTwin%20project)**<br>
-Ital-IA 2026 · AI for Industry · Rome · *accepted, pending publication*
+**[Digital Twin and Fintech Services for Sustainable Supply Chains – The SmarTwin project](https://ceur-ws.org/Vol-4364/paper81.pdf)**<br>
+Michele Di Capua, Angelo Ciaramella, Emanuel Di Nardo, Pietro Catalano, Pasquale Perillo, **Ciro Vitale**, Pietro D’Ambrosio, Aniello De Prisco, Luigi Ferraro<br>
+Ital-IA 2026 · AI for Industry · Rome · [*CEUR Workshop Proceedings*, Vol. 4364, pp. 371–376](https://ceur-ws.org/Vol-4364/#paper81)
 
 ---
 
-[hello@cirovitale.me](mailto:hello@cirovitale.me) &nbsp;·&nbsp; [cirovitale.me](https://cirovitale.me/en)
+[hello@cirovitale.me](mailto:hello@cirovitale.me)
