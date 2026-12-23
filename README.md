@@ -43,9 +43,9 @@ A multimodal TensorFlow model combines glucose monitor and Fitbit signals with i
 
 ## Research
 
-**[Bridging the Latency Gap: A Multi-Agent System for Low-Latency Intraday Trading](https://doi.org/10.1016/j.eswa.2026.135514)**<br>
+**[Bridging the latency gap: A multi-agent system for low-latency intraday trading](https://doi.org/10.1016/j.eswa.2026.135514)**<br>
 **Ciro Vitale**, Gerardo Iovane<br>
-*Expert Systems with Applications* · Elsevier · Art. 135514 · 2026 · [Thesis](https://cirovitale.me/en#a-multi-agent-system-for-financial-trading-based-on-artificial-intelligence)
+*Expert Systems with Applications* · Elsevier · Vol. 340 · Art. 135514 · 2027 · [Thesis](https://cirovitale.me/en#a-multi-agent-system-for-financial-trading-based-on-artificial-intelligence)
 
 **[Chain-to-Cognition: From Blockchain-Certified Events to Agentic Supply Chain Digital Twins](https://ceur-ws.org/Vol-4364/paper85.pdf)**<br>
 **Ciro Vitale**, Pasquale Perillo, Pietro Catalano, Salvatore Moscariello, Angelo Ciaramella, Michele Di Capua, Aniello De Prisco<br>
